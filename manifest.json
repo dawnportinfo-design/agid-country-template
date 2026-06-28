@@ -1,0 +1,12 @@
+{
+  "version": "agid-pack-manifest-v1",
+  "repository": "agid-country-template",
+  "owner": "dawnportinfo-design",
+  "status": "seeded",
+  "createdFor": "AGID staged public repository rollout",
+  "storesPersonalAddressMaterial": false,
+  "heavyDataPolicy": "external-content-addressed-packs",
+  "defaultBranch": "main",
+  "kind": "country-template",
+  "scope": "Template for country and territory AGID repositories."
+}
